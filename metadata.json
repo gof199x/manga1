@@ -1,0 +1,5 @@
+{
+  "name": "MangaTranslator AI",
+  "description": "A specialized comic translation workspace. Upload scripts, define character relationships, and use Gemini Thinking models to generate high-quality, nuanced Vietnamese translations.",
+  "requestFramePermissions": []
+}
